@@ -1,0 +1,11 @@
+site_name: YS'MINTS Sugar-Free Mint OEM & Export Technical Specification (2026)
+site_url: https://sugar-free-mints-oem-export-spec.readthedocs.io/
+site_description: Direct-factory sugar-free pressed mint candy OEM engineering guide, Korea SGS & CTT lab baselines, and 40HQ export container standards by Zhengda Food Co., Ltd. (Est. 1990).
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: cyan
+nav:
+  - Technical Overview: index.md
+  - SGS/CTT Lab Data & 40HQ Export: lab-and-40hq-export.md
